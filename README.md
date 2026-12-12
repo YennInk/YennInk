@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/banner.svg" width="100%" alt="Banner"/>
+<img src="./assets/blackhole.jpg" width="100%" alt="Black hole"/>
 
 <h1>Yenn</h1>
 <p><sub>Student Developer</sub></p>
@@ -35,3 +35,5 @@ I'm Yenn, a student developer interested in building useful software, exploring 
 ---
 
 <p align="center"><sub>let's build something.</sub></p>
+
+<p align="center"><img src="./assets/flower.png" width="100%" alt="White spider lilies"/></p>
