@@ -27,7 +27,7 @@ I'm Yenn, currently a student working on small projects and exploring different 
 ---
 
 <div align="center">
-<img align="middle" width="60%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=YennInk&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=eeeeee&amp;text_color=cccccc&amp;icon_color=aaaaaa&amp;border_color=30363d&amp;rank_icon=github"/><img src="./assets/butterfly-v3.svg" width="30%" alt="ASCII butterfly" align="middle"/>
+<img align="middle" width="60%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=YennInk&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=eeeeee&amp;text_color=cccccc&amp;icon_color=aaaaaa&amp;border_color=30363d&amp;rank_icon=github"/> &nbsp; <img src="./assets/butterfly-card.svg" width="30%" alt="ASCII butterfly" align="middle"/>
 
 </div>
 
