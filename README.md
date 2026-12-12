@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/blackhole.jpg" width="100%" alt="Black hole"/>
+<img src="./assets/blackhole.jpg" width="70%" alt="Black hole"/>
 
 <h1>Yenn</h1>
 <p><sub>Student Developer</sub></p>
@@ -9,7 +9,7 @@
 
 ### whoami
 
-I'm Yenn, a student developer interested in building useful software, exploring new technologies and experimenting with clean interfaces. I enjoy learning by building, particularly in Android development, web applications and automation.
+I'm Yenn, currently a student working on small projects and exploring different technologies. I enjoy learning by building and experimenting with new ideas.
 
 ---
 
