@@ -28,12 +28,11 @@ I'm Yenn, a student developer interested in building useful software, exploring 
 
 <div align="center">
 <img width="60%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=YennInk&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=eeeeee&amp;text_color=cccccc&amp;icon_color=aaaaaa&amp;border_color=30363d&amp;rank_icon=github"/>
-<br/>
-<img width="50%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YennInk&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=eeeeee&amp;text_color=cccccc&amp;border_color=30363d"/>
+
 </div>
 
 ---
 
-<p align="center"><sub>let's build something.</sub></p>
+<p align="center"><b>let's build together.</b><br/><a href="mailto:xentic.onn@gmail.com">xentic.onn@gmail.com</a></p>
 
 <p align="center"><img src="./assets/flower.png" width="100%" alt="White spider lilies"/></p>
