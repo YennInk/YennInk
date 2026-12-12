@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/blackhole.jpg" width="70%" alt="Black hole"/>
+<img src="./assets/blackhole.jpg" width="68%" alt="Black hole"/><img src="./assets/butterfly.svg" width="30%" alt="ASCII butterfly"/>
 
 <h1>Yenn</h1>
 <p><sub>Student Developer</sub></p>
