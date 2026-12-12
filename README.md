@@ -9,7 +9,7 @@
 
 ### whoami
 
-I'm Yenn, currently a student working on small projects and exploring different technologies. I enjoy learning by building and experimenting with new ideas.
+I'm Yenn, currently a student working on small projects and exploring different technologies.
 
 ---
 
